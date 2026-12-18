@@ -15,10 +15,10 @@ public class DoubleTest {
 
   @Test
   public void testSumTriangle() {
-    assertEquals(0, Double.sumTriangle(1));
-    assertEquals(1, Double.sumTriangle(2));
-    assertEquals(4, Double.sumTriangle(3));
-    assertEquals(165, Double.sumTriangle(10));
+    assertEquals(1, Double.sumTriangle(1));
+    assertEquals(4, Double.sumTriangle(2));
+    assertEquals(10, Double.sumTriangle(3));
+    assertEquals(220, Double.sumTriangle(10));
   }
 
   @Test
