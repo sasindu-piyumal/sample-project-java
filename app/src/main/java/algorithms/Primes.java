@@ -21,7 +21,7 @@ public class Primes {
   }
 
   /**
-   * Sums all prime numbers from 0 to n
+   * Sums all prime numbers from 0 to n (exclusive of n)
    *
    * @param n The number of prime numbers to sum.
    * @return The sum of the first n prime numbers.
