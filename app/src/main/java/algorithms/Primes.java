@@ -21,14 +21,14 @@ public class Primes {
   }
 
   /**
-   * Sums all prime numbers from 0 to n
+   * Sums all prime numbers in the inclusive range from 0 through n.
    *
-   * @param n The number of prime numbers to sum.
-   * @return The sum of the first n prime numbers.
+   * @param n The inclusive upper bound of the numeric range to examine.
+   * @return The sum of prime values from 0 through n, inclusive.
    */
   public static int SumPrimes(int n) {
     int sum = 0;
-    for (int i = 0; i < n; i++) {
+    for (int i = 0; i <= n; i++) {
       if (IsPrime(i)) {
         sum = sum + i;
       }
